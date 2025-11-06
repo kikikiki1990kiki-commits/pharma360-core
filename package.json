@@ -1,0 +1,25 @@
+{
+  "name": "pharma360-core",
+  "version": "1.0.0",
+  "description": "Pharma360 Core Secure Backend - Safe Executor",
+  "type": "module",
+  "main": "safeExecutor.js",
+  "scripts": {
+    "start": "node safeExecutor.js",
+    "dev": "nodemon safeExecutor.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "crypto": "^1.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "author": "Pharma360 Team",
+  "license": "MIT"
+}
+
